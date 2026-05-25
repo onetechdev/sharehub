@@ -1,0 +1,27 @@
+// capacitor.config.json
+{
+  "appId": "com.sharehub.app",
+  "appName": "ShareHub",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": false,
+    "minWebViewVersion": 60
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0a0a14",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "dark",
+      "backgroundColor": "#0a0a14"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
